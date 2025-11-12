@@ -1,0 +1,125 @@
+
+.container {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.container img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.calculator {
+  background: rgba(25, 19, 129, 0.89);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(9, 8, 43, 0.3);
+  width: 360px;
+  text-align: center;
+  border: 1px solid rgba(19, 14, 14, 0.3);
+}
+
+/* Display area */
+.display input {
+  width: 100%;
+  height: 60px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1.8rem;
+  padding: 10px;
+  text-align: right;
+  margin-bottom: 20px;
+  background: rgba(243, 235, 235, 0.9);
+  color: #0f1010;
+  font-family: 'Consolas', monospace;
+}
+
+/* Button rows */
+.calculator div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Calculator buttons */
+input[type="button"] {
+  width: 65px;
+  height: 55px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 12px;
+  background: rgba(11, 1, 1, 0.975);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 2px 5px rgba(3, 7, 7, 0.2);
+}
+
+/* Hover effect */
+input[type="button"]:hover {
+  background: rgba(46, 147, 18, 0.938);
+  color: #b5c2b6;
+  box-shadow: 0 0 10px rgba(224, 252, 252, 0.8);
+  transform: scale(1.05);
+}
+
+/* Operator buttons style */
+input[value="AC"],
+input[value="DEL"],
+input[value="="],
+input[value="+"],
+input[value="-"],
+input[value="*"],
+input[value="/"] {
+  background: rgba(207, 34, 34, 0.874);
+  color: #121010;
+  font-weight: bold;
+}
+
+input[value="AC"]:hover,
+input[value="DEL"]:hover,
+input[value="="]:hover {
+  background: #ff4d4d;
+  color: #f3efef;
+}
+
+/* Special math buttons */
+input[value="sin"],
+input[value="cos"],
+input[value="tan"],
+input[value="log"],
+input[value="ln"],
+input[value="√"],
+input[value="∛"],
+input[value="∜"],
+input[value="π"],
+input[value="%"],
+input[value="!"] {
+  background:  #ec6f09;
+  color: #fff;
+  font-weight: 600;
+}   
+
+input[value="sin"]:hover,
+input[value="cos"]:hover,
+input[value="tan"]:hover,
+input[value="log"]:hover,
+input[value="ln"]:hover,
+input[value="√"]:hover,
+input[value="∛"]:hover,
+input[value="∜"]:hover,
+input[value="π"]:hover,
+input[value="%"]:hover,
+input[value="!"]:hover {
+  background: #ec6f09;
+  color: #000;
+}
